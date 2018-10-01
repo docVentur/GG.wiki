@@ -1,12 +1,12 @@
-# carot
-# hash
-# pipe
-# slash
-# dot
-# at
-# star
-# dollar
-# percent
-# colon
-# underscore
-# semicolon
+# 1 carot
+# 2 hash
+# 3 pipe
+# 4 slash
+# 5 dot
+# 6 at
+# 7 star
+# 8 dollar
+# 9 percent
+# 10 colon
+# 11 underscore
+# 12 semicolon 
